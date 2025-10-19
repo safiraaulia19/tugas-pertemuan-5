@@ -1,0 +1,83 @@
+h1 {
+    text-align: center;
+    color: black;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+body {
+    background-color: white;
+    color: black; 
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    min-height: 100vh;
+}
+
+#itemForm {
+    background-color: white;
+    padding: 30px;
+    border-radius: 15px;
+    width: 90%;
+    max-width: 100%;
+    box-shadow: 0 4px 12px black;
+}
+
+#itemInput {
+    max-width: 100%;
+    width: 90%;
+    padding: 10px;
+    border-color: lightgrey;
+}
+#itemInput:focus {
+    border-color: blue;
+    box-shadow: blue;
+}
+
+#tombol {
+    background-color: rgb(255, 0, 212);
+    color: white; 
+    padding: 10px 15px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    box-shadow: 0 4px 12px black;
+    transition: background-color 0.3s ease
+}
+
+#tombol:hover {
+    background-color: rgb(255, 120, 244);
+}
+
+#errorMessage{
+    color:red;
+    font-size: small;
+    margin-top: 5px;
+    text-align: left
+}
+
+#daftar {
+    list-style: none;
+    padding: 0;
+    color: black;
+    font-size: large;
+}
+
+#daftar li{
+    display: flex;
+    align-items: center;
+    padding: 15px;
+    margin-bottom: 8px;
+    background-color: white;
+    box-shadow: 0 4px 12px black;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+#itemInput.invalid {
+    border-color: red !important;
+}
+
+#itemInput.Valid {
+    border-color: green !important;
+}
